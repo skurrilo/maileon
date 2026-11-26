@@ -11,7 +11,7 @@ Gem::Specification.new do |spec|
   spec.summary       = %q{Ruby v3 wrapper for Maileon API.}
   spec.description   = %q{Ruby v3 wrapper for Maileon email marketing software API.}
   spec.homepage      = "https://github.com/skurrilo/maileon"
-  spec.license       = "GPL-3.0"
+  spec.license       = "Nonstandard"
   spec.required_ruby_version = ">= 3.0.0"
 
   spec.files         = `git ls-files -z`.split("\x0")
