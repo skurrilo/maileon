@@ -20,7 +20,7 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
 
   spec.add_runtime_dependency "excon", "~> 0.99.0"
-  spec.add_runtime_dependency "json", "~> 2.6.0"
+  spec.add_runtime_dependency "json"
   spec.add_runtime_dependency "rails", "~> 7.0"
   spec.add_runtime_dependency "nokogiri"
   spec.add_development_dependency "bundler"
