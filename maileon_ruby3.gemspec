@@ -21,7 +21,7 @@ Gem::Specification.new do |spec|
 
   spec.add_runtime_dependency "excon"
   spec.add_runtime_dependency "json"
-  spec.add_runtime_dependency "rails", "~> 7.0"
+  spec.add_runtime_dependency "rails"
   spec.add_runtime_dependency "nokogiri"
   spec.add_development_dependency "bundler"
   spec.add_development_dependency "rake"
