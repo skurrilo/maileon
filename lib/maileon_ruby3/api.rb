@@ -19,7 +19,7 @@ module MaileonRuby3
     end
 
     def ping
-      @session.get(:path => "#{@path}/ping", :headers => get_headers)
+      @session.get(:path => "#{@path}ping", :headers => get_headers)
     end
 
     def create_contact(params, body={})
